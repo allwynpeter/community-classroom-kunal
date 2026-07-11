@@ -5,3 +5,5 @@ this is the bug fix
 let me know how it worked
 this is for featuere branch 
 lets see how it works
+ohh i understood now
+this is to commit from feature branch
